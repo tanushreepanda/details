@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="mode">
+        <button class="light_mode active">
+            <?xml version="1.0"?><svg style="enable-background:new 0 0 24 24;" version="1.1" viewBox="0 0 24 24"
+                xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+                <style type="text/css">
+                    .st0 {
+                        display: none;
+                    }
+
+                    .st1 {
+                        display: inline;
+                    }
+
+                    .st2 {
+                        opacity: 0.2;
+                        fill: none;
+                        stroke: #000000;
+                        stroke-width: 5.000000e-02;
+                        stroke-miterlimit: 10;
+                    }
+                </style>
+                <g class="st0" id="grid_system" />
+                <g id="_icons">
+                    <path
+                        d="M7,12c0,2.8,2.2,5,5,5s5-2.2,5-5s-2.2-5-5-5S7,9.2,7,12z M12,9c1.7,0,3,1.3,3,3s-1.3,3-3,3s-3-1.3-3-3S10.3,9,12,9z" />
+                    <path d="M13,5V3c0-0.6-0.4-1-1-1s-1,0.4-1,1v2c0,0.6,0.4,1,1,1S13,5.6,13,5z" />
+                    <path
+                        d="M19.1,4.9c-0.4-0.4-1-0.4-1.4,0l-1.4,1.4c-0.4,0.4-0.4,1,0,1.4c0.2,0.2,0.5,0.3,0.7,0.3s0.5-0.1,0.7-0.3l1.4-1.4   C19.5,6,19.5,5.3,19.1,4.9z" />
+                    <path d="M21,11h-2c-0.6,0-1,0.4-1,1s0.4,1,1,1h2c0.6,0,1-0.4,1-1S21.6,11,21,11z" />
+                    <path
+                        d="M17.7,16.2c-0.4-0.4-1-0.4-1.4,0s-0.4,1,0,1.4l1.4,1.4c0.2,0.2,0.5,0.3,0.7,0.3s0.5-0.1,0.7-0.3c0.4-0.4,0.4-1,0-1.4   L17.7,16.2z" />
+                    <path d="M11,19v2c0,0.6,0.4,1,1,1s1-0.4,1-1v-2c0-0.6-0.4-1-1-1S11,18.4,11,19z" />
+                    <path
+                        d="M4.9,19.1c0.2,0.2,0.5,0.3,0.7,0.3s0.5-0.1,0.7-0.3l1.4-1.4c0.4-0.4,0.4-1,0-1.4s-1-0.4-1.4,0l-1.4,1.4   C4.5,18,4.5,18.7,4.9,19.1z" />
+                    <path d="M2,12c0,0.6,0.4,1,1,1h2c0.6,0,1-0.4,1-1s-0.4-1-1-1H3C2.4,11,2,11.4,2,12z" />
+                    <path
+                        d="M6.3,4.9c-0.4-0.4-1-0.4-1.4,0s-0.4,1,0,1.4l1.4,1.4C6.5,8,6.8,8.1,7.1,8.1S7.6,8,7.8,7.8c0.4-0.4,0.4-1,0-1.4L6.3,4.9z" />
+                </g>
+            </svg>
+        </button>
+        <button class="dark_mode">
+            <?xml version="1.0"?><svg data-name="Layer 2" id="Layer_2" viewBox="0 0 35 35"
+                xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M18.44,34.68a18.22,18.22,0,0,1-2.94-.24,18.18,18.18,0,0,1-15-20.86A18.06,18.06,0,0,1,9.59.63,2.42,2.42,0,0,1,12.2.79a2.39,2.39,0,0,1,1,2.41L11.9,3.1l1.23.22A15.66,15.66,0,0,0,23.34,21h0a15.82,15.82,0,0,0,8.47.53A2.44,2.44,0,0,1,34.47,25,18.18,18.18,0,0,1,18.44,34.68ZM10.67,2.89a15.67,15.67,0,0,0-5,22.77A15.66,15.66,0,0,0,32.18,24a18.49,18.49,0,0,1-9.65-.64A18.18,18.18,0,0,1,10.67,2.89Z" />
+            </svg>
+        </button>
+    </div>
+    <div class="time">
+        <div class="clock">
+            <div class="clock_timer">
+                <span class="hour">00</span>
+                <span class="colon">:</span>
+                <span class="minute">00</span>
+                <span class="colon">:</span>
+                <span class="second">00</span>
+            </div>
+
+            <div class="time_formate">
+                <div id="time_formate-container"></div>
+            </div>
+        </div>
+    </div>
+    <div class="battery-container">
+        <div class="battery">
+            <div class="battery-level" id="battery-level"></div>
+        </div>
+        <p class="status" id="status-text"></p>
+    </div>
+    <div class="location">
+
+    </div>
+    <div class="device">
+        <span>Device:</span>
+        <div class="device_icon">
+            <?xml version="1.0"?><svg class="mobile" id="Layer_1_1_" style="enable-background:new 0 0 16 16;" version="1.1" viewBox="0 0 16 16" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M5,16h6c1.105,0,2-0.895,2-2V2c0-1.105-0.895-2-2-2H5C3.895,0,3,0.895,3,2v12C3,15.105,3.895,16,5,16z M4,2h8v12H4V2z"/></svg>
+            <svg class="desktop" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" id="Layer_1_1_" style="enable-background:new 0 0 16 16;" version="1.1" viewBox="0 0 16 16" xml:space="preserve"><path d="M15,3c0-0.552-0.448-1-1-1H2C1.448,2,1,2.448,1,3v9H0c0,1.105,0.895,2,2,2h12c1.105,0,2-0.895,2-2h-1V3z M14,12H2V3h12V12z"/></svg>
+        </div>
+    </div>
+    <div class="fullscreenbtn">
+        <button class="fullscreen">
+            <?xml version="1.0"?><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <g>
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path d="M20 3h2v6h-2V5h-4V3h4zM4 3h4v2H4v4H2V3h2zm16 16v-4h2v6h-6v-2h4zM4 19h4v2H2v-6h2v4z" />
+                </g>
+            </svg>
+        </button> <!-- new fullscreen button -->
+        <button class="fullscreenOff">
+            <?xml version="1.0"?><svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <g>
+                    <path d="M0 0h24v24H0z" fill="none" />
+                    <path d="M18 7h4v2h-6V3h2v4zM8 9H2V7h4V3h2v6zm10 8v4h-2v-6h6v2h-4zM8 15v6H6v-4H2v-2h6z" />
+                </g>
+            </svg>
+        </button>
+    </div>
+    <script src="time.js"></script>
+    <script src="battery.js"></script>
+    <script src="location.js"></script>
+    <script src="dark-mode.js"></script>
+    <script src="fullscreen.js"></script>
+    <script src="device.js"></script>
+</body>
+
+</html>

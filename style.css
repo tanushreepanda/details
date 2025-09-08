@@ -1,0 +1,102 @@
+.clock {
+    display: flex;
+    gap: 10px;
+}
+.battery {
+    width: 70px;
+    height: 30px;
+    border: 4px solid #333;
+    border-radius: 8px;
+    position: relative;
+}
+.dark-mode .battery {
+    border: 4px solid white;
+}
+.battery::after {
+    content: "";
+    width: 12px;
+    height: 30px;
+    background: #333;
+    position: absolute;
+    top: 50%;
+    right: -16px;
+    transform: translateY(-50%);
+    border-radius: 3px;
+}
+.dark-mode .battery::after {
+    background: white;
+}
+.battery-level {
+    height: 100%;
+    width: 0%;
+    background: linear-gradient(90deg, #76ff03, #00c853);
+    border-radius: 4px;
+    transition: width 0.3s ease;
+}
+.status {
+    margin-top: 10px;
+    font-size: 18px;
+}
+.dark-mode {
+    background-color: black;
+    color: white;
+}
+.mode {
+    display: flex;
+    height: 100%;
+    background: #cacaca;
+    padding: 7px;
+    border-radius: 30px;
+    max-width: 75px;
+    width: 100%;
+    justify-content: space-between;
+}
+.mode button {
+    background: none;
+    border: none;
+    padding: 5px;
+    display: flex;
+}
+.mode button svg {
+    width: 25px;
+    height: 25px;
+}
+.dark-mode .mode {
+    background-color: white;
+}
+.mode button svg path {
+    fill: white;
+}
+.dark-mode .mode button svg path {
+    fill: white;
+}
+.mode button.active {
+    background: blue;
+    color: #fff;
+    border-radius: 50%;
+}
+.dark-mode .mode .light_mode svg path {
+    fill: black;
+}
+.fullscreenOff {
+    display: none;
+}
+.fullscreenbtn button svg {
+    width: 20px;
+    height: 20px;
+}
+.fullscreenbtn {
+    right: 0;
+    display: inline-block;
+    position: absolute;
+    bottom: 0;
+}
+.device_icon svg {
+    width: 20px;
+    height: 20px;
+    fill: grey;
+}
+.device {
+    display: flex;
+    gap: 5px;
+}
